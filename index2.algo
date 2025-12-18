@@ -1,0 +1,45 @@
+ALGORITHM some de elements de groupes
+VAR
+    T1 : array_name : ARRAY_OF INTEGER[6];
+    T2 : array_name : ARRAY_OF INTEGER[6];
+    i , j : INTEGER
+    Som : INTEGER
+    EXT :BOOLEAN
+BEGIN
+    write("Donner le nombre d'élements du 1er tableau :")
+    red (tableau T1)
+    write("entrer les elements du premier tableau")
+    FOR i FROM 0 TO sizeT1 - 1 DO
+        read(T1[i])
+    END_FOR
+    write("Donner le nombre d'élements du 2em tableau :")
+    red (tableau T2)
+    write("entrer les elements du deuxième tableau")
+    FOR i FROM 0 TO sizeT2 - 1 DO
+        read(T2[i])
+    END_FOR
+    Som:=0
+    FOR i FROM 0 TO sizeT1 - 1   DO
+        EXT := false
+        FOR j FROM 0 TO sizeT2 -1  DO
+        IF T1[i] = T2[j] THEN
+        EXT :=true
+        END_IF
+    END_FOR
+    IF EXT = false THEN
+        Som:= Som + T1[i]
+    END_IF
+    END_FOR
+    FOR j FROM 0  TO sizeT2 - 1 DO
+    EXT:= false
+    FOR i FROM 0 TO sizeT1 - 1 DO
+        IF T2[j] = T1[i] THEN
+            EXT :=true
+        END_IF
+    END_FOR
+    IF EXT = false THEN
+        Som := Som + T2[j]
+    END_IF
+    END_FOR
+    write ("le somme des elements du tableaux=" , som)
+END
