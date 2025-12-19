@@ -1,3 +1,4 @@
+/probleme 1
 ALGORITHM some de elements de groupes
 VAR
     T1 : array_name : ARRAY_OF INTEGER[6];
@@ -42,4 +43,30 @@ BEGIN
     END_IF
     END_FOR
     write ("le somme des elements du tableaux=" , som)
+END
+/probleme 2
+ALGORITHM dot-product
+VAR
+    ps:real
+    v1,v2:ARRAY_OF type[real];
+    n,t,i,j: INTEGER
+    Dot:FLOAT
+BEGIN
+    write ("donner le nombre de vecteur:")
+    read (n)
+    FOR i FROM 1 TO n DO
+        write("donner le vecteurs:")
+        read(valeur)
+        write("donner le vecteur v1 :")
+        FOR j FROM 1 TO n  DO
+            set_instructions
+        read(v1[j])
+        END_FOR
+        call product(v1,v2, size ,ps)
+        IF ps=0 THEN
+            write("les vecteurs sont orthogonaux.")
+            ELSE
+                write("les vecteurs  ne sont pas orthogonaux.")
+        END_IF
+    END_FOR
 END
